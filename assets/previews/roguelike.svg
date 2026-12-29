@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 126" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.3"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#191d36"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#526185" opacity=".42"/></pattern>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#bg)"/>
+  <rect width="100%" height="100%" rx="12" fill="url(#dots)"/>
+  <path d="M32 63H309M122 40L301 54M122 86L301 72M207 23L302 49M207 103L302 77" stroke="#a371f7" stroke-width="2"/>
+  <circle cx="331" cy="63" r="23" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="331" cy="63" r="34" fill="#0d1117" stroke="#a371f7" stroke-width="2"/>
+  <circle cx="331" cy="63" r="45" fill="#0d1117" stroke="#53488c" stroke-width="2"/>
+  <path d="M331 44L337 57 350 63 337 69 331 82 325 69 312 63 325 57Z" stroke="#e6edf3" stroke-width="3"/>
+  <path d="M68 45h30M149 94h37M235 37h18M394 63h36" stroke="#58a6ff" stroke-width="3"/>
+</svg>
