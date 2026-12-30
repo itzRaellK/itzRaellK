@@ -14,32 +14,34 @@ A primeira entrega é o README do perfil. Depois vêm a bio, os repositórios fi
 - Mostrar engenharia de IA por meio de exemplos concretos, como seleção de contexto, uso de ferramentas e revisão de mudanças no Nav. O uso de IA no próprio fluxo de desenvolvimento é outra questão. Antes de incluir uma frase sobre isso, confirmar como Israel delega, revisa e testa o trabalho.
 - Usar apenas TypeScript, Python, C#, C++, Unity e Unreal Engine na linha de tecnologias principais. Evitar adjetivos genéricos, níveis de proficiência, gráficos de atividade, streaks e coleções de logotipos.
 
-## Estrutura escolhida — opção A
+## Estrutura do README
 
 Manter a apresentação, a disponibilidade e os contatos em cerca de meia tela. A galeria pode continuar abaixo. A ordem deve funcionar também com as imagens desativadas.
 
 1. Banner horizontal com nome, especialidade em destaque e área complementar.
 2. Duas frases curtas sobre formação e trabalho atual, seguidas da disponibilidade e dos contatos.
-3. Quatro projetos em uma tabela de duas colunas, com links, uma frase por projeto e tecnologias essenciais. A primeira linha mostra IA aplicada e a segunda aproxima jogos e software.
-4. Uma linha de stack principal.
+3. Edict em destaque, com descrição, tecnologias, captura da Sophia e link para a demonstração.
+4. Quatro projetos em uma tabela de duas colunas, com links, uma frase por projeto e tecnologias essenciais. A primeira linha mostra IA aplicada e a segunda aproxima jogos e software.
+5. Uma linha de stack principal.
 
 | Coluna esquerda | Coluna direita |
 | --- | --- |
 | Nav · agentes para VS Code | Friday · tutoria de idiomas por voz |
 | Action Roguelike · gameplay em C++ | KesslerLog · acompanhamento de partidas |
 
-A opção B usa uma linha por projeto com prévia à esquerda e texto à direita. É a alternativa se a leitura em telas estreitas ficar ruim. A opção C reserva a largura toda ao projeto principal e coloca dois menores abaixo. Reavaliar quando houver uma demonstração pública que justifique esse destaque.
+Se a grade ficar apertada em telas estreitas, avaliar uma linha por projeto com prévia à esquerda e texto à direita.
 
 ## Curadoria e demonstrações
 
 | Projeto | Evidência pública | Próxima demonstração |
 | --- | --- | --- |
+| [Edict](https://github.com/itzRaellK/edict-system) | A [demonstração da Sophia](https://github.com/itzRaellK/edict-system/blob/main/docs/reference/assets/readme/sophia.gif) mostra uma consulta a processos com dados fictícios. | Mostrar uma alteração de registro proposta pela Sophia e aprovada por quem usa o app. |
 | [Nav](https://github.com/itzRaellK/nav-extension) | O README atual usa Nav. A descrição do repositório ainda menciona NextDev. | Gravar uma tarefa pequena, o uso de uma ferramenta e a revisão do diff no VS Code. |
 | [Friday](https://github.com/itzRaellK/friday-voice-tutor) | O [GIF da esfera](https://github.com/itzRaellK/friday-voice-tutor/blob/main/docs/images/orb-speaking.gif) mostra o estado de fala. | Mostrar uma pergunta, a resposta e uma correção com legendas. Deixar o áudio para uma demonstração completa no projeto. |
 | [Action Roguelike](https://github.com/itzRaellK/ue5-action-roguelike) | Estudo em Unreal Engine 5 com o curso de Tom Looman. Identificar a origem no perfil. | Capturar o personagem lançando um projétil mágico em uma cena de teste. |
 | [KesslerLog](https://github.com/itzRaellK/kesslerlog) | Aplicação web para registrar sessões de jogo. | Iniciar o cronômetro, encerrar a sessão e abrir o histórico com dados fictícios. |
 
-Avaliar [Next AI](https://github.com/itzRaellK/next-ai) quando for possível explicar seu diferencial em uma frase e demonstrá-lo. Revisar a seleção sempre que um projeto mudar de nome, escopo ou disponibilidade.
+Revisar a seleção sempre que um projeto mudar de nome, escopo ou disponibilidade.
 
 ### Projeto privado de agentes
 
@@ -64,7 +66,7 @@ Referências tipográficas para peças futuras incluem Space Grotesk, Inter e Je
 
 ### Padrão das prévias
 
-- Começar com capas vetoriais estáticas e oferecer a animação existente da Friday sob demanda. Usar capturas reais para demonstrar o funcionamento.
+- Usar uma captura real do Edict, manter capas vetoriais estáticas na grade e oferecer as demonstrações do Edict e da Friday por link.
 - Guardar o banner em assets/branding/ e as capas e gravações em assets/previews/. Usar caminhos relativos e nomes estáveis.
 - Para gravações, testar 16:9, 5 a 10 segundos, 12 a 18 fps e até 3 MB por arquivo. Priorizar texto legível, uma ação por clipe e retorno natural ao início.
 - Comparar GIF e WebP animado no GitHub. Limitar a duas animações simultâneas na primeira experiência. Preferir capa com link se houver distração, lentidão ou perda de legibilidade.
@@ -72,9 +74,9 @@ Referências tipográficas para peças futuras incluem Space Grotesk, Inter e Je
 
 ## Implementação e critérios de aceite
 
-- [x] Definir hierarquia, selecionar quatro projetos públicos e escolher a opção A.
-- [x] Montar a primeira versão em inglês com banner, grade, stack e contato.
-- [ ] Validar arquivos locais, links de projetos e marcação.
+- [x] Definir a hierarquia com Edict como projeto principal e quatro projetos na grade.
+- [x] Montar o README em inglês com banner, destaque, grade, stack e contato.
+- [x] Validar arquivos locais, links de projetos e marcação.
 - [ ] Revisar no GitHub em temas claro e escuro e em larguras de celular e desktop. Verificar cortes, rolagem horizontal, contraste, ordem de leitura e links com imagens desativadas.
 - [ ] Confirmar título, disponibilidade, contatos e descrição do fluxo de trabalho com IA antes de publicar.
 - [ ] Gravar as demonstrações, comparar peso e legibilidade e escolher quais incorporar.

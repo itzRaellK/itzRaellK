@@ -1,11 +1,21 @@
 ![Israel Kessler — Applied AI Engineering and Game Development](assets/branding/banner.svg)
 
-I'm a Brazilian software developer with a degree in Digital Games. I build tools for coding agents, voice apps that run locally, and gameplay systems in C++.
+I'm a Brazilian software developer with a degree in Digital Games. I build AI-powered desktop apps, tools for coding agents, and gameplay systems in C++.
 
 **Open to remote junior roles in software or game development.**<br/>
 [LinkedIn](https://www.linkedin.com/in/itzisrael/) · [itzkesslerdev@gmail.com](mailto:itzkesslerdev@gmail.com)
 
-## Featured projects
+## Featured project
+
+### [Edict](https://github.com/itzRaellK/edict-system)
+
+A desktop workspace for law firms to manage clients, cases, and documents. Its AI assistant, Sophia, coordinates specialized agents to answer questions using case records and asks for confirmation before changing them.
+
+**Electron · React · TypeScript · Fastify · LangGraph · Supabase** · [Watch the Sophia demo](https://github.com/itzRaellK/edict-system/blob/main/docs/reference/assets/readme/sophia.gif)
+
+<img src="assets/previews/edict.png" width="640" alt="Sophia answers a question about which cases for a fictional client are awaiting a medical assessment." />
+
+## More projects
 
 <table>
   <tr>
